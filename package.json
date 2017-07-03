@@ -1,0 +1,23 @@
+{
+  "name": "google-shopping-feed-generator",
+  "version": "1.0.0",
+  "description": "Servizio che genera feed xml per google shopping, dei prodotti in magento",
+  "main": "google-shopping-feed-generator.js",
+  "repository": {
+    "type": "git",
+    "url": "git+http://pansetta.crispybacon.it/api/google-shopping-feed-generator.git"
+  },
+  "author": "Manuel Visentin",
+  "dependencies": {
+    "cron": "^1.2.1",
+    "fs": "0.0.1-security",
+    "jstoxml": "^0.2.4",
+    "promise": "^8.0.0",
+    "rc": "^1.2.1",
+    "request": "^2.81.0",
+    "request-promise": "^4.2.1",
+    "rp": "^0.2.0",
+    "xml": "^1.0.1"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,11 @@
+{
+    "magentoapi": {
+        "endpoint": "https://api.pedaled.com/",
+        "stores": "stores",
+        "products": "products",
+        "product": "product",
+        "sizes": "attributes/size",
+        "colors": "attributes/color",
+        "categories": "categories"
+    }
+}
